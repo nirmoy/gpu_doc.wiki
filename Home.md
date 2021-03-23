@@ -9,3 +9,4 @@ Ok let us recap what TTMs TT shrinker does here:
 
 The pages we got from the shmem file are easily swapable to disk after the copy is completed. But only if IO is not already blocked because the shrinker was called from an allocation restricted by GFP_NOFS or GFP_NOIO.
 
+https://www.spinics.net/lists/dri-devel/msg292055.html
